@@ -1,17 +1,4 @@
-# act8frmproducto
-
-A new Flutter project.
-
-## Getting Started
-
-This project is a starting point for a Flutter application.
-
-A few resources to get you started if this is your first Flutter project:
-
-- [Learn Flutter](https://docs.flutter.dev/get-started/learn-flutter)
-- [Write your first Flutter app](https://docs.flutter.dev/get-started/codelab)
-- [Flutter learning resources](https://docs.flutter.dev/reference/learning-resources)
-
-For help getting started with Flutter development, view the
-[online documentation](https://docs.flutter.dev/), which offers tutorials,
-samples, guidance on mobile development, and a full API reference.
+<img width="877" height="899" alt="image" src="https://github.com/user-attachments/assets/dd6a885b-0cc3-4ca7-86e8-ffe715b7ca3e" />
+<img width="898" height="405" alt="image" src="https://github.com/user-attachments/assets/0a64bef4-8a2b-4f5b-ada8-1d9e21790114" />
+<img width="849" height="409" alt="image" src="https://github.com/user-attachments/assets/d61dc2ba-6795-4cad-9f58-aec47b2c9ede" />
+<img width="914" height="400" alt="image" src="https://github.com/user-attachments/assets/d7ba0d16-8223-43b9-bd12-565837de5916" />
